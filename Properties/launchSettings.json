@@ -8,6 +8,16 @@
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
+    },
+    "course": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5149",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "OTEL_SERVICE_NAME": "nikita-li-ft302",
+        "OTEL_EXPORTER_OTLP_ENDPOINT": "https://fiit-backend-telemetry.duckdns.org",
+        "OTEL_EXPORTER_OTLP_PROTOCOL": "http/protobuf"
+      }
     }
   }
 }

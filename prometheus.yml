@@ -1,0 +1,7 @@
+scrape_configs:
+  - job_name: nikita-li-ft302
+    scrape_interval: 5s
+    static_configs:
+      - targets: ["host.docker.internal:5149"]
+        labels:
+          service_name: nikita-li-ft302
